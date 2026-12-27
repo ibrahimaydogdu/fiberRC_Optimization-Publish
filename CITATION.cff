@@ -1,0 +1,18 @@
+# PLACEHOLDER: complete before publication (authors, title, DOI, repository URL, licence).
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article (placeholder)."
+title: "fiberRC_Optimization (title to be completed)"
+type: software
+authors:
+  - family-names: "TO-BE-COMPLETED"
+    given-names: "TO-BE-COMPLETED"
+repository-code: "TO-BE-COMPLETED"
+license: "TO-BE-COMPLETED"
+preferred-citation:
+  type: article
+  title: "TO-BE-COMPLETED (manuscript title)"
+  authors:
+    - family-names: "TO-BE-COMPLETED"
+      given-names: "TO-BE-COMPLETED"
+  journal: "TO-BE-COMPLETED"
+  year: 2026

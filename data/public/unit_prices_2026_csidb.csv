@@ -1,0 +1,12 @@
+item,csidb_poz,description,unit,price_TL_2026,note
+concrete_C25/30,15.150.1005,Ready-mix concrete C25/30 placed by pump (delivery included),m3,3524.35,used for C25 class
+concrete_C30/37,15.150.1006,Ready-mix concrete C30/37 placed by pump (delivery included),m3,3649.35,
+concrete_C35/45,15.150.1007,Ready-mix concrete C35/45 placed by pump (delivery included),m3,3836.85,
+concrete_C40/50,15.150.1008,Ready-mix concrete C40/50 placed by pump (delivery included),m3,3961.85,
+rebar_material_d8-12,10.130.1704,Ribbed reinforcing bar S420 d8-12 mm (factory),kg,24.20,
+rebar_material_d14-32,10.130.1705,Ribbed reinforcing bar S420 d14-32 mm (factory),kg,24.20,
+rebar_labour_d8-12,15.160.1003,Cutting / bending / placing ribbed bar d8-12,ton,46482.43,
+rebar_labour_d14-28,15.160.1004,Cutting / bending / placing ribbed bar d14-28,ton,44681.18,
+formwork_timber,15.180.1002,Timber plain-surface formwork for concrete and RC,m2,873.03,
+steel_fibre_hooked_glued,10.300.4014,Glued hooked-end steel wire fibre (TS EN 14889-1) 0.90 mm dia x 60 mm,kg,90.00,sensitivity factors 0.50-2.00 applied in the paper
+usd_rate_TCMB,,CBRT 31.12.2025 USD forex buying 42.8457 / selling 42.9229 arithmetic mean,TL per USD,42.8843,information column only

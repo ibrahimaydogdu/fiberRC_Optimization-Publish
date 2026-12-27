@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Ex2 unit tests (console runner, same style as Ö1 FemRcModel.Tests). V1 checkpoint (EX2_SPEC §10 V1), geometry, orientation, Decode bounds, Q17 block. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>Ex2ModelTests</RootNamespace>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <Deterministic>true</Deterministic>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Ex2Model\Ex2Model.vbproj" />
+    <ProjectReference Include="..\FemCore\FemCore.vbproj" />
+    <ProjectReference Include="..\RcCore\RcCore.vbproj" />
+    <ProjectReference Include="..\FemRcModel\FemRcModel.vbproj" />
+    <PackageReference Include="MathNet.Numerics" Version="5.0.0" />
+    <PackageReference Include="System.ValueTuple" Version="4.5.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\TestSupport\SyntheticFibre.vb" />
+  </ItemGroup>
+</Project>

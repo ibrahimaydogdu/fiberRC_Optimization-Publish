@@ -1,0 +1,22 @@
+# build output
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.user
+*.suo
+.vs/
+packages/
+# ETABS / analysis files
+*.edb
+*.EDB
+*.mat
+*.e2k
+*.ebk
+# local run output
+out/
+runs_out/
+*.log
+# REFEREE-ONLY DATA: excluded by default. The repository owner removes the next line ONLY for a private referee repository.
+reviewer_only/
